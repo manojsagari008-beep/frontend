@@ -1,0 +1,43 @@
+.middle-bg{
+    background-color: white;
+    height: 150px;
+    width: 100vw;
+    margin-top: 120px;
+}
+.imagr-div{
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+}
+.image{
+    margin-left: 95px;
+    gap: 40px;
+    height: 80px;
+    width: 80px;
+    margin-top: 10px;
+}
+.middle-bg{
+    display: flex;
+    gap: 40px;
+    
+}
+.para{
+    margin-left: 20px;
+    gap: 10px;
+}
+.middle-bg-2{
+    background-color: white;
+    height: 180px;
+    width: 97vw;
+    margin-top: 10px;
+    margin-left: 18px;
+    border: 1px solid rgb(231, 206, 206);
+    box-shadow: 0 0 5 white;
+}
+.image-2{
+   height: 180px;
+    width: 97vw;
+}
+.image-2:active{
+    box-shadow: 0 0 15px black ;
+}

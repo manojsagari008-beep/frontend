@@ -1,0 +1,6 @@
+.frame{
+    width: 100vw;
+    background-color: rgb(235, 229, 229);
+    height: 200vh;
+    border: 2px solid rgb(228, 49, 49);
+}

@@ -1,0 +1,43 @@
+.main{
+    background-color: white;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    box-shadow: 0 0 10px black;
+    
+}
+.image1{
+    height: 120px;
+    width: 220px;
+    margin-left: 25px;
+}
+.navbar-1{
+    display: flex;
+}
+.search-bar{
+    margin-top: 35px;
+    margin-left: 25px;
+    height: 50px;
+    width: 700px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+.button{
+    margin-top: 38px;
+    margin-left: 30px;
+    width: 80px;
+    display: flex;
+    gap: 20px;
+    height: 50px;
+    width: 350px;
+}
+.button-log:hover{
+    background-color: rgb(41, 41, 231);
+    color: white;
+    box-shadow: 0 0 5px black;
+    color: white;
+}
+.button-log:active{
+    box-shadow: 0 0 10px red;
+    font-style: italic;
+}

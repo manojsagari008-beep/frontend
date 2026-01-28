@@ -1,0 +1,43 @@
+.body-part{
+   background-color: white;
+    height: 310px;
+    width: 97vw;
+    margin-top: 10px;
+    margin-left: 18px;
+    border: 1px solid rgb(231, 206, 206);
+    box-shadow: 0 0 5 white;
+    display: flex;
+}
+
+.cards{
+    height: 270px;
+    width: 180px;
+    background-color: white;
+    border-radius: 30px;
+    margin-left: 20px;
+    border: 1px solid black;
+    text-align: center;
+    margin-top: 20px;
+}
+.cards:hover{
+    box-shadow: 0 0 12px black;
+}
+.cards:active{
+    box-shadow: 0 0 12px red;
+}
+
+.card-image{
+    height: 160px;
+    width: 120px;
+    margin-top: 10px;
+}
+.card-image:hover{
+    box-shadow: 0 0 10px black;
+    border-radius: 8px;
+}
+.card-image:active{
+    box-shadow: 0 0 15px rgb(5, 5, 230);
+}
+.paragrap{
+    color: rgb(68, 204, 50);
+}
